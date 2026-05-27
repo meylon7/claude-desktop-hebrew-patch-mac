@@ -1,0 +1,1 @@
+# claude-desktop-hebrew-patch-mac
